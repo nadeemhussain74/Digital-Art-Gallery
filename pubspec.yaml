@@ -1,0 +1,61 @@
+name: art_gallery_app
+description: A beautiful offline art gallery Flutter app.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  animated_bottom_navigation_bar: ^1.2.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/art6.jpg
+    - assets/images/art4.jpg
+    - assets/images/art3.jpg
+    - assets/images/art7.jpg
+    - assets/images/art8.jpg
+    - assets/images/art9.jpg
+    - assets/images/art10.jpg
+    - assets/images/art11.jpg
+    - assets/images/art_icon.png
+    - assets/images/art_icon1.png
+    - assets/images/art12.jpg
+    - assets/images/art13.jpg
+    - assets/images/art14.jpg
+    - assets/images/art15.jpg
+    - assets/images/art16.jpg
+    - assets/images/art17.jpg
+    - assets/images/art18.jpg
+    - assets/images/art19.jpg
+    - assets/images/art20.jpg
+    - assets/images/art21.jpg
+    - assets/images/art22.jpg
+    - assets/images/art23.jpg
+    - assets/images/art24.jpg
+    - assets/images/art25.jpg
+    - assets/images/art26.jpg
+    - assets/images/art27.jpg
+    - assets/images/art28.jpg
+    - assets/images/art29.jpg
+    - assets/images/art30.jpg
+    - assets/images/startup1.png
+    - assets/images/background.png
+    - assets/images/surreal4.jpg
+    - assets/images/surreal5.jpg
+    - assets/images/surreal6.jpg
+    - assets/images/surreal8.jpg
+    - assets/images/surreal13.jpg
+    - assets/images/surreal17.jpg
